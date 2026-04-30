@@ -1,0 +1,7 @@
+C:\Users\THONG\source\repos\Exercise LMS\obj\Debug\Exercise LMS.csproj.AssemblyReference.cache
+C:\Users\THONG\source\repos\Exercise LMS\obj\Debug\Exercise LMS.csproj.CoreCompileInputs.cache
+C:\Users\THONG\source\repos\Exercise LMS\bin\Debug\Exercise LMS.exe.config
+C:\Users\THONG\source\repos\Exercise LMS\bin\Debug\Exercise LMS.exe
+C:\Users\THONG\source\repos\Exercise LMS\bin\Debug\Exercise LMS.pdb
+C:\Users\THONG\source\repos\Exercise LMS\obj\Debug\Exercise LMS.exe
+C:\Users\THONG\source\repos\Exercise LMS\obj\Debug\Exercise LMS.pdb
