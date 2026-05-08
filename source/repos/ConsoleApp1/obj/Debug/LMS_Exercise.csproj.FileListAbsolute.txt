@@ -1,0 +1,6 @@
+C:\Users\THONG\source\repos\ConsoleApp1\obj\Debug\LMS_Exercise.csproj.AssemblyReference.cache
+C:\Users\THONG\source\repos\ConsoleApp1\obj\Debug\LMS_Exercise.csproj.CoreCompileInputs.cache
+C:\Users\THONG\source\repos\ConsoleApp1\bin\Debug\LMS_Exercise.exe
+C:\Users\THONG\source\repos\ConsoleApp1\bin\Debug\LMS_Exercise.pdb
+C:\Users\THONG\source\repos\ConsoleApp1\obj\Debug\LMS_Exercise.exe
+C:\Users\THONG\source\repos\ConsoleApp1\obj\Debug\LMS_Exercise.pdb
